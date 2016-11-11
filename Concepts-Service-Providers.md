@@ -9,7 +9,6 @@ provider account through which it provides services to Wire users.
   * [Accounts](#accounts)
   * [Services](#services)
     * [Authentication](#services-authentication)
-    * [Discovery](#services-discovery)
     * [Bots](#services-bots)
         * [State](#services-bots-state)
         * [Lifecycle](#services-bots-lifecycle)
@@ -86,13 +85,6 @@ secret bearer token bound to that specific bot and the conversation the
 bot is created in. These tokens are referred to as "bot tokens". Bot
 tokens do not expire but they are implicitly invalidated when the
 associated bot is removed from the conversation.
-
-<a name="services-discovery"/>
-### Discovery
-
-Users discover services through a public "service directory" that can be
-browsed based on service tags and service names. Only public, enabled
-services are visible in the service directory.
 
 <a name="services-bots"/>
 ### Bots

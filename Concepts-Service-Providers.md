@@ -21,7 +21,7 @@ provider account through which it provides services to Wire users.
 ## Accounts
 
 Provider accounts are registered and administered through a dedicated
-website, [provider.wire.com](https://provider.wire.com/) (TODO!).
+website, [developer.wire.com](https://developer.wire.com/) (TODO!).
 After initial registration and e-mail verification, provider accounts
 are subject to approval by Wire staff before they can be used to
 register services.

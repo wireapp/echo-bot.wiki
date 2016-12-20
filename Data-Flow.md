@@ -9,7 +9,6 @@
         "members": [
             {
                 "id": "fed64a84-4df0-420a-ae6f-a1ff7ff41ea9", 
-                "service": null, 
                 "status": 0
             }
         ], 

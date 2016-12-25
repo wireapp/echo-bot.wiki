@@ -1,5 +1,18 @@
-# User adds new service to a conversation BE calls this:
+# User Creates new conversation
+```
+-XPOST /conversations
+```
 
+# User Adds service to conversation (this could be existing conversation or newly created empty one)
+```
+-XPOST /conversations/f0dc6989-f862-4c53-a257-06044cd23d41/bots -d '
+{
+    "provider": "72c39282-8d88-47a5-a11e-73c965be48fe",
+    "service": "6ecb0d92-7c16-412a-9d7f-74624b6e9d00"
+}'
+```
+
+# Wire Backend (BE) calls:
 ```
 -XPOST /bots -d'
 {

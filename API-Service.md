@@ -469,6 +469,7 @@ A user profile as seen by a bot has the following attributes:
   * `id` (String): The user ID.
   * `name` (String): The user name.
   * `accent_id` (Number): The accent colour ID.
+  * `handle` (String): The user handle (unique @username)
 
 Example:
 
@@ -481,7 +482,8 @@ Example:
     <   {
     <     "id": "a79846f9-6c95-416c-b3e5-7054d40ff04c",
     <     "name": "SomeUser",
-    <     "accent_id": 1
+    <     "accent_id": 1,
+    <     "handle": "someuser123"
     <   }
     < ]
 
